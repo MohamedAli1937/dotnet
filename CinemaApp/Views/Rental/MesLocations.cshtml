@@ -1,0 +1,8 @@
+@model List<CinemaApp.ViewModels.RentalVm>
+<h1>Mes locations</h1>
+<ul>
+@foreach (var r in Model)
+{
+    <li><a asp-action="Details" asp-route-id="@r.Id">@r.Title</a> : @r.RentedAt.ToLocalTime()</li>
+}
+</ul>

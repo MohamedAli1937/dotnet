@@ -1,0 +1,8 @@
+@model Genre
+<h1>Ajouter un genre</h1>
+<form asp-action="Create" method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <label asp-for="Name"></label><input asp-for="Name" class="form-control" /><span asp-validation-for="Name" class="text-danger"></span>
+    <button class="btn btn-primary mt-2">Enregistrer</button>
+</form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

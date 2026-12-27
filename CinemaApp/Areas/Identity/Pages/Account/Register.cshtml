@@ -1,0 +1,10 @@
+@page
+@model RegisterModel
+<h1>Inscription</h1>
+<form method="post">
+    <div asp-validation-summary="All" class="text-danger"></div>
+    <label asp-for="Input.Email"></label><input asp-for="Input.Email" class="form-control" />
+    <label asp-for="Input.City">Ville</label><input asp-for="Input.City" class="form-control" />
+    <label asp-for="Input.Password">Mot de passe</label><input asp-for="Input.Password" class="form-control" />
+    <button class="btn btn-primary mt-2">S'inscrire</button>
+</form>

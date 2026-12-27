@@ -1,0 +1,11 @@
+@model Customer
+<h1>Ajouter un client</h1>
+<form asp-action="Create" method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    @if (ViewBag.Errors is IEnumerable<string> errors) { <ul class="text-danger">@foreach (var error in errors) { <li>@error</li> }</ul> }
+    <label asp-for="Name"></label><input asp-for="Name" class="form-control" /><span asp-validation-for="Name" class="text-danger"></span>
+    <label asp-for="Email"></label><input asp-for="Email" class="form-control" /><span asp-validation-for="Email" class="text-danger"></span>
+    <label asp-for="MembershipTypeId">Type d'abonnement</label><select asp-for="MembershipTypeId" asp-items="ViewBag.Memberships" class="form-control"></select>
+    <button class="btn btn-primary mt-2">Enregistrer</button>
+</form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

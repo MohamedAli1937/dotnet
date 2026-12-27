@@ -1,0 +1,10 @@
+@model Movie
+<h2>Détails du Film</h2>
+<div class="details">
+    <div class="affiche">@Model.Name</div>
+    <div class="info">
+        <p><strong>ID:</strong> @Model.Id</p>
+        <p><strong>Nom:</strong> @Model.Name</p>
+    </div>
+</div>
+<p><a asp-action="WithCustomers" asp-route-id="@Model.Id">Clients</a> | <a asp-action="Index">Retour</a></p>

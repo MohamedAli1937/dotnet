@@ -1,0 +1,15 @@
+@model IEnumerable<Movie>
+<h2>Liste des Films</h2>
+<table>
+    <thead><tr><th>ID</th><th>Nom</th><th>Image</th></tr></thead>
+    <tbody>
+    @foreach (var m in Model)
+    {
+        <tr>
+            <td>@m.Id</td>
+            <td><a asp-action="Details" asp-route-id="@m.Id">@m.Name</a></td>
+            <td><div class="image"></div></td>
+        </tr>
+    }
+    </tbody>
+</table>
